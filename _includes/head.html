@@ -11,5 +11,8 @@
   {%- comment -%} Umami analytics: only in production and only once a website ID is set. {%- endcomment -%}
   {%- if jekyll.environment == 'production' and site.umami.website_id != "" -%}
     <script defer src="{{ site.umami.src }}" data-website-id="{{ site.umami.website_id }}"></script>
+    {%- if page.track_scroll_depth -%}
+      <script defer src="{{ '/assets/js/scroll-depth.js' | relative_url }}"></script>
+    {%- endif -%}
   {%- endif -%}
 </head>
