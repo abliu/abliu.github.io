@@ -3,6 +3,7 @@ layout: post
 title: "I (Honestly) Don't Regret My PhD"
 tags: [work]
 importance: 7
+homepage_feature: "Personal essay"
 track_scroll_depth: true
 ---
 
