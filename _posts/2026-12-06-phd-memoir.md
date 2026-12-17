@@ -131,37 +131,7 @@ This paper built trust with Mike, and when it came time for my second paper, he 
 
 Those two years flew by. I dove into the work intellectually and also kept a happy work-life balance. Outside of the lab, I got reintroduced to volleyball --- a sport I hadn't played since middle school --- when my PhD classmate organized a beach game at one of our program retreats. I soon started playing ten hours per week, watching YouTube videos on spiking form, and even injuring (and then rehabbing) my right shoulder. Volleyball has been an obsession ever since. Volleyball and biking were also welcome breaks every couple hours from sitting in front of the computer.
 
-I also had the opportunity to try out policy work by contributing to the Bipartisan Commission on Biodefense's [Apollo report](https://biodefensecommission.org/reports/the-apollo-program-for-biodefense-winning-the-race-against-biological-threats/). Our report recommended that the federal government invest \$10 billion annually in R&D in a set of pandemic-related technologies to prepare for future pandemics. These technological priorities ended up having an influence on President Biden's 2021 American Pandemic Preparedness Plan, which requested \$65 billion for faster vaccines and pharmaceuticals, personal protective equipment, and other technologies.[^17] Unfortunately, this plan didn't get implemented because it didn't have Congressional champions, but our months of work had at least achieved a necessary first step of convincing higher-ups in the Biden administration.
-
----
-
-There was a lot of discussion at this time about what had gone wrong during COVID-19 and how to better prepare for future pandemics. In 2021, former FDA Commissioner Scott Gottlieb published his answer in his book *Uncontrolled Spread: Why COVID-19 Crushed Us and How We Can Defeat the Next Pandemic*. Our Apollo report provided a technological side of the answer. In the pandemic preparedness and biosecurity fields, grantmakers, government staffers, and researchers saw a short window of opportunity to push for pandemic preparedness measures while COVID-19 was still fresh in the public mind.
-
-I feel that Gottlieb's book has some of the most nuanced diagnoses of things that could've improved in the US response. While acknowledging the US's success with vaccine development in Operation Warp Speed, he elegantly shows how---on multiple fronts like testing, contact tracing, masks, and school closures---mistakes were made by multiple actors. For example:
-
-> In the absence of good information, bad information was able to guide the debate. Perhaps nowhere did this play out with more conflict and misfortune than in the debate over masks... Other nations, including South Korea, had mandated the wearing of masks. Initially, \[US\] task force members were reluctant to embrace a similar recommendation. One of their early concerns was that guidance to wear masks would send a mixed message about the benefits of social distancing...\
-> \
-> There was also long-standing ambivalence at the CDC toward the use of masks. One task force member told me that the CDC raised concerns that masks would end up encouraging consumers who wore them to touch their face more, and in turn make them more likely to spread infection through fomites. One instance: the CDC initially told a major airline that their flight attendants couldn't wear masks because the CDC was concerned that the flight personnel did not know how to properly fit the masks, and it would lead to more touching of their faces and could ultimately increase spread. The concerns were based, in part, on the CDC's flawed premise that more of the early transmission was being driven by droplets and contaminated surfaces rather than aerosolization. One senior airline executive told me that their internal data showed that after their flight personnel started to wear masks, the incidence of coronavirus infections among staff fell sharply.\
-> \
-> Masks had never been viewed as a standard part of the response to a pandemic. In fact, the much-discussed pandemic plan that the Obama administration had provided to the incoming Trump team didn't take up the issue of widespread masking as a potential approach to containing a pandemic, or even mention masks a single time.
-
-My friend Carl asked me how much of pandemic preparedness is technology vs. \"we know mostly what to do but lack the political will and systematic incentives to achieve it.\" My answer is both: certain technological advancements could certainly improve our preparedness, *and* the US could've handled COVID-19 much better even with the technology in 2019 (and probably closed some of the \~4x gap in deaths per capita with countries like South Korea). For the latter, the US government probably needs to
-
-1.  shift certain responsibilities and powers to the right parties (for example, perhaps test manufacturing should be done by test manufacturing companies rather than the CDC) and
-
-2.  invest in better pre-pandemic preparation for test manufacturing, medical supply stockpiling, etc.
-
-Preparation can be a lot of work: South Korea's testing capacity was an impressive 20,000 tests per day in the opening weeks of its outbreak,[^18] but South Korea invested for years in the domestic diagnostics industry (including the supply chain of testing components like PCR reagents and the planning to ensure test kits were compatible with lab equipment across the country). Good preparation also required committing to a playbook: when COVID-19 hit, the South Korean government quickly reimbursed, provided SARS-CoV-2 samples to, and granted regulatory approval to the diagnostics companies. Then the South Korean CDC committed to using testing as part of an aggressive test-and-trace program to squash new clusters of COVID-19.
-
-To Carl's question, there is an issue of political will here: many governments have a poor track record of investing in such preparation once the pandemic has passed. The biosecurity field calls this the "cycle of panic and neglect." Some philanthropists and private organizations have hoped to sidestep this by (advocating for) investment in private supplies of masks, early detection capabilities, etc.[^19]
-
-I wish I had better answers for what to focus on in preparation for future pandemics. If you asked me to pick priorities, my hunch would be to follow these [recommendations](https://blueprintbiosecurity.org/) for the government and private organizations to:
-
-1.  stock up on masks (elastomeric respirators),
-
-2.  investigate and deploy environmental disinfection like far-UVC light, and
-
-3.  continuously monitor for new outbreaks in wastewater and sentinel surveillance.
+I also had the opportunity to try out policy work by contributing to the Bipartisan Commission on Biodefense's [Apollo report](https://biodefensecommission.org/reports/the-apollo-program-for-biodefense-winning-the-race-against-biological-threats/). Our report recommended that the federal government invest \$10 billion annually in R&D in a set of pandemic-related technologies to prepare for future pandemics. These technological priorities ended up having an influence on President Biden's 2021 American Pandemic Preparedness Plan, which requested \$65 billion for faster vaccines and pharmaceuticals, personal protective equipment, and other technologies.[^17] Unfortunately, this plan didn't get implemented because it didn't have Congressional champions, but our months of work had at least achieved a necessary first step of convincing higher-ups in the Biden administration. (See [Appendix] for more thoughts on what we could do better for the next pandemic.)
 
 ## Year 5: Graduation
 
@@ -283,10 +253,6 @@ My wife Freya summarized the PhD experience for me as follows: "a career pause t
 
 [^17]: See the plan [here](https://bidenwhitehouse.archives.gov/wp-content/uploads/2021/09/American-Pandemic-Preparedness-Transforming-Our-Capabilities-Final-For-Web.pdf). The Biden plan supported every one of the 15 technology priorities we recommended in the Apollo report, so we feel we did ultimately influence the plan.
 
-[^18]: According to Gottlieb, that is a per capita level of testing that the US wouldn't reach for about four months into our epidemic.
-
-[^19]: For example, see [here](https://defensesindepth.bio/the-four-pillars-a-hypothesis-for-countering-catastrophic-biological-risk/) and [here](https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics).
-
 [^20]: The quote from my program's DAC [guidelines](https://bmiphd.hms.harvard.edu/sites/g/files/omnuum6836/files/2026-03/BIG_dac_guidelines_2026_1.pdf): "While we do not require a first-author research paper for degree attainment, we hope that the vast majority of graduating students will have at least one published first-author, peer-reviewed, primary research paper at least submitted or largely prepared prior to graduation." This is less stringent than a requirement for a paper to be fully accepted because there can be months or years of work to get acceptance, in addition to the research: writing and making figures for the paper, getting it prepared for journal submission, then submitting it (multiple times), then doing additional experiments or argumentation based on reviewers' revisions, and *then* getting the paper accepted.
 
 [^21]: Don't worry; that friend ended up finding a home in a different Harvard PhD program and also graduated in five years total.
@@ -322,3 +288,33 @@ My wife Freya summarized the PhD experience for me as follows: "a career pause t
 [^36]: A calculated estimate of the number of people impacted by his job (and by how much), often measured in QALYs (quality-adjusted life years).
 
 [^37]: These can be more impactful than the job too! I'll repeat what Paul Graham [said](https://www.paulgraham.com/greatwork.html): "Develop a habit of working on your own projects... If you do manage to do great work one day, it will probably be on a project of your own. It may be within some bigger project, but you\'ll be driving your part of it." I've always found side projects to be fulfilling, and historically, many great projects have emerged from side projects. Nassim Taleb's *Antifragile* lists many discoveries that came from 19th- and 20th-century English priests with free time: "The Reverends Thomas Bayes (as in Bayesian probability) and Thomas Malthus (Malthusian overpopulation) are the most famous. But there are many more surprises... Rev. Edmund Cartwright invented the power loom, contributing to the Industrial Revolution; Rev. Jack Russell bred the terrier; Rev. William Buckland was the first authority on dinosaurs; Rev. William Greenwell invented modern archaeology; Rev. Octavius Pickard-Cambridge was the foremost authority on spiders; Rev. George Garrett invented the submarine; Rev. Gilbert White was the most esteemed naturalist of his day; Rev. M. J. Berkeley was the top expert on fungi; Rev. John Michell helped discover Uranus; and many more."
+
+## Appendix: What to Do Better for the Next Pandemic
+
+From 2020-2023, there was a lot of discussion about what had gone wrong during COVID-19 and how to better prepare for future pandemics. In 2021, former FDA Commissioner Scott Gottlieb published his answer in his book *Uncontrolled Spread: Why COVID-19 Crushed Us and How We Can Defeat the Next Pandemic*. Our Apollo report provided a technological side of the answer. In the pandemic preparedness and biosecurity fields, grantmakers, government staffers, and researchers saw a short window of opportunity to push for pandemic preparedness measures while COVID-19 was still fresh in the public mind.
+
+I feel that Gottlieb's book has some of the most nuanced diagnoses of things that could've improved in the US response. While acknowledging the US's success with vaccine development in Operation Warp Speed, he elegantly shows how---on multiple fronts like testing, contact tracing, masks, and school closures---mistakes were made by multiple actors. For example:
+
+> In the absence of good information, bad information was able to guide the debate. Perhaps nowhere did this play out with more conflict and misfortune than in the debate over masks... Other nations, including South Korea, had mandated the wearing of masks. Initially, \[US\] task force members were reluctant to embrace a similar recommendation. One of their early concerns was that guidance to wear masks would send a mixed message about the benefits of social distancing...\
+> \
+> There was also long-standing ambivalence at the CDC toward the use of masks. One task force member told me that the CDC raised concerns that masks would end up encouraging consumers who wore them to touch their face more, and in turn make them more likely to spread infection through fomites. One instance: the CDC initially told a major airline that their flight attendants couldn't wear masks because the CDC was concerned that the flight personnel did not know how to properly fit the masks, and it would lead to more touching of their faces and could ultimately increase spread. The concerns were based, in part, on the CDC's flawed premise that more of the early transmission was being driven by droplets and contaminated surfaces rather than aerosolization. One senior airline executive told me that their internal data showed that after their flight personnel started to wear masks, the incidence of coronavirus infections among staff fell sharply.\
+> \
+> Masks had never been viewed as a standard part of the response to a pandemic. In fact, the much-discussed pandemic plan that the Obama administration had provided to the incoming Trump team didn't take up the issue of widespread masking as a potential approach to containing a pandemic, or even mention masks a single time.
+
+My friend Carl asked me how much of pandemic preparedness is technology vs. \"we know mostly what to do but lack the political will and systematic incentives to achieve it.\" My answer is both: certain technological advancements could certainly improve our preparedness, *and* the US could've handled COVID-19 much better even with the technology in 2019 (and probably closed some of the \~4x gap in deaths per capita with countries like South Korea). For the latter, the US government probably needs to
+
+1.  shift certain responsibilities and powers to the right parties (for example, perhaps test manufacturing should be done by test manufacturing companies rather than the CDC) and
+
+2.  invest in better pre-pandemic preparation for test manufacturing, medical supply stockpiling, etc.
+
+Preparation can be a lot of work: South Korea's testing capacity was an impressive 20,000 tests per day in the opening weeks of its outbreak (a per capita level the US wouldn't reach for about four months into our epidemic). South Korea had invested for years in the domestic diagnostics industry (including the supply chain of testing components like PCR reagents and the planning to ensure test kits were compatible with lab equipment across the country). Good preparation also required committing to a playbook: when COVID-19 hit, the South Korean government quickly reimbursed, provided SARS-CoV-2 samples to, and granted regulatory approval to the diagnostics companies. Then the South Korean CDC committed to using testing as part of an aggressive test-and-trace program to squash new clusters of COVID-19.
+
+To Carl's question, there is an issue of political will here: many governments have a poor track record of investing in such preparation once the pandemic has passed. The biosecurity field calls this the "cycle of panic and neglect." Some philanthropists and private organizations have hoped to sidestep this by (advocating for) investment in private supplies of masks, early detection capabilities, etc. (see [here](https://defensesindepth.bio/the-four-pillars-a-hypothesis-for-countering-catastrophic-biological-risk/) and [here](https://www.gcsp.ch/publications/delay-detect-defend-preparing-future-which-thousands-can-release-new-pandemics)).
+
+I wish I had better answers for what to focus on in preparation for future pandemics. If you asked me to pick priorities, my hunch would be to follow these [recommendations](https://blueprintbiosecurity.org/) for the government and private organizations to:
+
+1.  stock up on masks (elastomeric respirators),
+
+2.  investigate and deploy environmental disinfection like far-UVC light, and
+
+3.  continuously monitor for new outbreaks in wastewater and sentinel surveillance.
