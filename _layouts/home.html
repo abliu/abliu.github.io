@@ -41,7 +41,7 @@ layout: default
       {%- for post in featured_posts -%}
       <article class="post-row featured-post" data-tags="{{ post.tags | join: ' ' | escape }}">
         <p class="featured-post-label">{{ post.homepage_feature | escape }}</p>
-        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.translation %} ({% include translation-link.html translation=post.translation %}){% endif %}</h3>
       </article>
       {%- endfor -%}
       {%- for year in posts_by_year -%}

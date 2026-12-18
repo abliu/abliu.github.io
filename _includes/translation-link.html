@@ -1,0 +1,3 @@
+{%- if include.translation -%}
+  <a href="{{ include.translation.url | relative_url }}" lang="{{ include.translation.lang | escape }}" hreflang="{{ include.translation.lang | escape }}">{{ include.translation.label | escape }}</a>
+{%- endif -%}
